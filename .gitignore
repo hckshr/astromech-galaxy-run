@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+*.png
+refs/
+previous/
+v1/
+patch*.py
+test*.js
+deploy-mcp.js
+package.json
+package-lock.json
